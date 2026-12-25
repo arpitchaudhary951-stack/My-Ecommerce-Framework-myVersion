@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright test results
+test-results/
+playwright-report/
+blob-report/
+
+#REPORTS
+allure-report/
+allure-results/
+reports/
+
+#DEBUGG FILE
+*.log
+
+#OPERATING SYSTEM FILES
+
+.DS_Store
+Thumbs.db
+
+#ENVIRONMENT FILE
+.env
+.env.*
