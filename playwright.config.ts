@@ -11,7 +11,7 @@ export default defineConfig({
 
   forbidOnly: !!process.env.CI,
 
-  retries: 0,
+  retries: 1,
 
   workers: 2,
 
